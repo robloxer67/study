@@ -33,7 +33,7 @@ def main():
         write_log(filename, "Файл не найден")
         return
     except PermissionError:
-        print(f"Ошибка: Нет прав на чтение файла {filename}. Обратитесь к админимьратору")
+        print(f"Ошибка: Нет прав на чтение файла {filename}. Обратитесь к администратору")
         write_log(filename, "Ошибка доступа")
         return
     img = cv2.imdecode(np.frombuffer(data, dtype=np.uint8), cv2.IMREAD_COLOR)
